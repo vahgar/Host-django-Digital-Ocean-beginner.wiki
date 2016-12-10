@@ -4,3 +4,6 @@ Welcome to the Host-django-Digital-Ocean-beginner wiki!
 
 ## Step1:
 Buy a digital ocean server. For Beginners I recommed 5$ plan with ubuntu 14.04 64bits.
+
+## Step2:
+Login to you server.
