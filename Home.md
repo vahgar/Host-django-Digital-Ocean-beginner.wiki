@@ -13,3 +13,4 @@ Now you need to update and upgrade your server.
 
 ## Step4:
     $ sudo apt-get update
+    $ sudo apt-get upgrade
