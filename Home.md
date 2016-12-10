@@ -7,3 +7,9 @@ Buy a digital ocean server. For Beginners I recommed 5$ plan with ubuntu 14.04 6
 
 ## Step2:
 Login to you server.
+
+## Step3:
+Now you need to update and upgrade your server.
+
+## Step4:
+  ''' $ sudo apt-get update '''
