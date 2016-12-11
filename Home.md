@@ -16,5 +16,6 @@ Now you need to update and upgrade your server.
 
 ##Step4:
 We will be using python3 for this tutorial.
+
     $ sudo apt-get install python3-pip python3-dev libpq-dev postgresql postgresql-contrib nginx
 
